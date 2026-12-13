@@ -1,0 +1,27 @@
+{
+ "layers": {
+  "horse_body": [
+   {
+    "texture": "minecraft:iron"
+   }
+  ],
+  "humanoid": [
+   {
+    "texture": "minecraft:iron"
+   },
+   {
+    "texture": "dpsxmas:santa"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "minecraft:iron"
+   }
+  ],
+  "nautilus_body": [
+   {
+    "texture": "minecraft:iron"
+   }
+  ]
+ }
+}

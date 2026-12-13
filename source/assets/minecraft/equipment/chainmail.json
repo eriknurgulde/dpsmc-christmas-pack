@@ -1,0 +1,17 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "minecraft:chainmail"
+   },
+   {
+    "texture": "dpsxmas:santa"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "minecraft:chainmail"
+   }
+  ]
+ }
+}
