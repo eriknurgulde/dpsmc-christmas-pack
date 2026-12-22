@@ -1,2 +1,52 @@
-{"sleigh.hohoho":{"subtitle":"Santa laughs","sounds":[{"name":"dpsxmas:hohoho","attenuation_distance":96}]},
- "sleigh.bells":{"subtitle":"Sleigh bells jingle","sounds":[{"name":"dpsxmas:bells","attenuation_distance":96}]}}
+{
+ "sleigh.hohoho": {
+  "subtitle": "Santa laughs",
+  "sounds": [
+   {
+    "name": "dpsxmas:hohoho",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "sleigh.bells": {
+  "subtitle": "Sleigh bells jingle",
+  "sounds": [
+   {
+    "name": "dpsxmas:bells",
+    "attenuation_distance": 96
+   }
+  ]
+ },
+ "carol.jingle": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/jingle",
+    "stream": true
+   }
+  ]
+ },
+ "carol.joy": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/joy",
+    "stream": true
+   }
+  ]
+ },
+ "carol.wewish": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/wewish",
+    "stream": true
+   }
+  ]
+ },
+ "carol.tree": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/tree",
+    "stream": true
+   }
+  ]
+ }
+}
