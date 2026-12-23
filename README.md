@@ -2,7 +2,7 @@
 
 Slouchy 3D Santa hat, a snowy look for grass, leaves and rain, real carol recordings, sleigh sounds and 3D Christmas decorations for the DPSMC server's Christmas datapack. Minecraft Java 1.21.11.
 
-Download: `dpsmc-christmas-pack-v4.zip` (the server offers it automatically when you join).
+Download: `dpsmc-christmas-pack-v5.zip` (the server offers it automatically when you join).
 
 ## Sounds
 - "Santa Claus, Oh Oh Oh #4" and "Bells of Santa Claus": BigSoundBank.com, CC0.
