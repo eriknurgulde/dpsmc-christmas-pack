@@ -48,5 +48,13 @@
     "stream": true
    }
   ]
+ },
+ "carol.deck": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/deck",
+    "stream": true
+   }
+  ]
  }
 }
