@@ -16,5 +16,13 @@
     "attenuation_distance": 96
    }
   ]
+ },
+ "carol.wewish": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/wewish",
+    "stream": true
+   }
+  ]
  }
 }
