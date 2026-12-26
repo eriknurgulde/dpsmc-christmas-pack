@@ -16,45 +16,5 @@
     "attenuation_distance": 96
    }
   ]
- },
- "carol.jingle": {
-  "sounds": [
-   {
-    "name": "dpsxmas:carol/jingle",
-    "stream": true
-   }
-  ]
- },
- "carol.joy": {
-  "sounds": [
-   {
-    "name": "dpsxmas:carol/joy",
-    "stream": true
-   }
-  ]
- },
- "carol.wewish": {
-  "sounds": [
-   {
-    "name": "dpsxmas:carol/wewish",
-    "stream": true
-   }
-  ]
- },
- "carol.tree": {
-  "sounds": [
-   {
-    "name": "dpsxmas:carol/tree",
-    "stream": true
-   }
-  ]
- },
- "carol.deck": {
-  "sounds": [
-   {
-    "name": "dpsxmas:carol/deck",
-    "stream": true
-   }
-  ]
  }
 }
