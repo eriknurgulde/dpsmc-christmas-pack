@@ -24,5 +24,13 @@
     "stream": true
    }
   ]
+ },
+ "carol.jinglecalm": {
+  "sounds": [
+   {
+    "name": "dpsxmas:carol/jinglecalm",
+    "stream": true
+   }
+  ]
  }
 }
